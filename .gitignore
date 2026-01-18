@@ -1,0 +1,70 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.Python
+.env
+.env.*
+.venv/
+venv/
+ENV/
+env/
+pip-wheel-metadata/
+*.egg-info/
+.eggs/
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+*.code-workspace
+
+# =========================
+# macOS
+# =========================
+**/.DS_Store
+.AppleDouble
+.LSOverride
+
+# =========================
+# Logs & temp
+# =========================
+*.log
+*.tmp
+*.swp
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# RAG / Vector stores
+# =========================
+vectorstore/
+faiss_index/
+*.faiss
+*.pkl
+
+# =========================
+# Data / Corpora
+# =========================
+rag_corpus/
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# =========================
+# Secrets / API keys
+# =========================
+*.key
+*.pem
+*.json
+credentials.json
+google_credentials.json
+
